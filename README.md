@@ -1,2 +1,2 @@
 # Eshorts
-Educational shorts video sharing web platform
+Educational shorts sharing web platform
